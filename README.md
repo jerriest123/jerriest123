@@ -164,6 +164,7 @@ my own thoughts a little better.
 
 sometimes i just like the funny noises.
 
+<p align="center"> albums that my ears love currently: </p>
 <p align="center">
     <img src="album covers/halo.jpg" width="18%" alt="HALO">
     <img src="album covers/star.jpg" width="18%" alt="STAR">
