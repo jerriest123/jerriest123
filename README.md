@@ -311,7 +311,7 @@ things i enjoy experimenting with:
 ### 10. numbers and other suspicious statistics
 
 <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=jerriest123" show_icons=true bg_color=#090B13 title_color=B4A0F5 text_color=EDF2FF icon_color=829EFF hide_border=false width=48%>
+    <img src="https://github-readme-stats.vercel.app/api?username=jerriest123">
     <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jerriest123&layout=compact&bg_color=090B13&title_color=B4A0F5&text_color=EDF2FF&icon_color=829EFF&hide_border=false" width="40%">
 </p>
 
