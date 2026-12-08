@@ -44,6 +44,7 @@
 
 <p align="center">
     <sub>there is a very high chance that i have headphones on.</sub>
+    <sub>small note tho: everything here is subject to change. please dont expect this to be the completed product.</sub>
 </p>
 
 ---
@@ -140,8 +141,8 @@ interesting stuff out there for that.
 
 <br>
 
-- i enjoy making things feel personal.
-- i like exploring ideas across different fields.
+- i enjoy making things that represents me as a person.
+- i like exploring ideas across **MANY** different fields.
 - i have a tendency to overthink the little details.
 - music accompanies most of my creative process.
 - i occasionally make projects much bigger than intended.
@@ -152,7 +153,7 @@ interesting stuff out there for that.
 
 ### 05. the soundtrack to my existence
 
-music is a pretty significant part of my life.
+music is a significant part of my life.
 
 sometimes it's the inspiration behind an entire project.
 sometimes it's something that helps me understand
@@ -215,7 +216,7 @@ clark rainbow · jane remover · slayr · underscores
 
 ### 06. the little toolbox
 
-*a collection of things i occasionally poke with a stick.*
+*a collection of things i occasionally poke with a stick. occasionally with a branch.*
 
 **programming languages**
 
@@ -250,13 +251,13 @@ still occasionally losing arguments with compilers.
 
 | category | tools |
 | :--- | :--- |
-| operating systems | windows / ubuntu |
-| code editor | visual studio code |
+| operating systems | windows / ubuntu *(currently researching about arch linux ricing)* |
+| code editor | vsc |
 | compiler | gcc / g++ |
 | version control | git / github |
-| design | canva |
+| design | canva *(ill switch to photoshop in the future)* |
 | documentation | markdown |
-| emotional support | spotify |
+| emotional support | spotify and lots of games |
 
 ![Windows](https://img.shields.io/badge/Windows-090B13?style=flat-square)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-090B13?style=flat-square&logo=ubuntu&logoColor=FF9254)
@@ -377,7 +378,7 @@ time spent staring at error messages.</sub>
 - [ ] becoming a better programmer
 - [ ] finishing existing projects before starting new ones
 
-that last one might take a while.
+that last one might take a long while.
 
 ### 12. things i want to understand
 
@@ -388,9 +389,9 @@ creativity, communication, technology, and how
 all of these things influence one another.
 
 i'd love to create things that are both technically
-interesting and genuinely meaningful to someone.
+interesting and genuinely meaningful to someone and/or myself.
 
-i don't quite know where all of this will take me,
+i don't really know where all of this will take me,
 but that's part of what makes it interesting.
 
 ### 13. little notes from the void
@@ -406,7 +407,7 @@ the things i enjoy, the things i'm learning,
 the things i make, and the things i haven't
 quite figured out yet.
 
-consider it a work in progress.
+consider everything as a work in progress.
 
 just like its creator.
 
