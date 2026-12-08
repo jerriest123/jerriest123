@@ -169,7 +169,7 @@ sometimes i just like the funny noises.
     <img src="album covers/star.jpg" width="18%" alt="STAR">
     <img src="album covers/nitrous.jpg" width="18%" alt="NITROUS">
     <img src="album covers/octane.jpg" width="18%" alt="OCTANE">
-    <img src="album covers/prefer-not-to-say.jpg" width="18%" alt="Prefer not to say">
+    <img src="album covers/prefer not to say.jpg" width="18%" alt="Prefer not to say">
 </p>
 
 <p align="center">
