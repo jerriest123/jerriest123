@@ -1,6 +1,6 @@
 ## hello there 👋
 
-my name is jerry, and i am a student currently studying software development! <img width="128" height="110" alt="bcwavehellohihey" src="https://github.com/user-attachments/assets/a47c1c66-518f-4577-b153-8ed5df824ba1" />
+my name is jerry, and i am a student currently studying software development! <img width="100" height="110" alt="bcwavehellohihey" src="https://github.com/user-attachments/assets/a47c1c66-518f-4577-b153-8ed5df824ba1" />
 
 
 im currently working on my own website, some other websites and little starter projects to kickstart my journey into coding...........
