@@ -74,7 +74,7 @@
 
 ### 01. a little introduction
 
-helloooo! i'm jer, a university student from vietnam
+helloooo! i'm jerry, a university student from vietnam
 who happens to enjoy a little bit of everything.
 
 i spend a considerable amount of my time exploring
