@@ -66,7 +66,7 @@
 <!-- DISC 01 / THE HUMAN                      -->
 <!-- ======================================== -->
 
-## DISC 01 — the human
+## DISC 01 — the human behind the screen
 
 <p align="center">
     <img src="assets/headers/disc-01.png" width="100%">
@@ -74,7 +74,7 @@
 
 ### 01. a little introduction
 
-helloooo! i'm jerry, a university student from vietnam
+heyoo! i'm jerry, a university student from vietnam
 who happens to enjoy a little bit of everything.
 
 i spend a considerable amount of my time exploring
@@ -211,7 +211,7 @@ clark rainbow · jane remover · slayr · underscores
 <!-- DISC 02 / THE EXPERIMENTS                -->
 <!-- ======================================== -->
 
-## DISC 02 — the experiments
+## DISC 02 — the experiments and the messing abouts
 
 <p align="center">
     <img src="assets/headers/disc-02.png" width="100%">
@@ -364,7 +364,7 @@ time spent staring at error messages.</sub>
 <!-- DISC 03 / THE UNKNOWN                    -->
 <!-- ======================================== -->
 
-## DISC 03 — the unknown
+## DISC 03 — somewhere, someday..
 
 <p align="center">
     <img src="assets/headers/disc-03.png" width="100%">
