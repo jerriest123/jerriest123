@@ -165,11 +165,11 @@ my own thoughts a little better.
 sometimes i just like the funny noises.
 
 <p align="center">
-    <img src="assets/music/halo.jpg" width="18%" alt="HALO">
-    <img src="assets/music/star.jpg" width="18%" alt="STAR">
-    <img src="assets/music/nitrous.jpg" width="18%" alt="NITROUS">
-    <img src="assets/music/octane.jpg" width="18%" alt="OCTANE">
-    <img src="assets/music/prefer-not-to-say.jpg" width="18%" alt="Prefer not to say">
+    <img src="album covers/halo.jpg" width="18%" alt="HALO">
+    <img src="album covers/star.jpg" width="18%" alt="STAR">
+    <img src="album covers/nitrous.jpg" width="18%" alt="NITROUS">
+    <img src="album covers/octane.jpg" width="18%" alt="OCTANE">
+    <img src="album covers/prefer-not-to-say.jpg" width="18%" alt="Prefer not to say">
 </p>
 
 <p align="center">
