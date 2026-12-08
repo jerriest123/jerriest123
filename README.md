@@ -19,11 +19,11 @@
 
 ### ✦ a little about me
 
-hello! i'm jer, a university student from vietnam
+hello! i'm jerry, a university student from vietnam
 who happens to enjoy a little bit of everything.
 
 i spend my time exploring programming, designing
-digital experiences, learning about human psychology,
+digital concepts, learning about human psychology,
 and occasionally starting projects that are probably
 a little too ambitious for my own good.
 
