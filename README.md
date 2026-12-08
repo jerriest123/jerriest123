@@ -44,6 +44,9 @@
 
 <p align="center">
     <sub>there is a very high chance that i have headphones on.</sub>
+</p>
+
+<p align="center">
     <sub>small note tho: everything here is subject to change. please dont expect this to be the completed product.</sub>
 </p>
 
