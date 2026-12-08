@@ -1,41 +1,86 @@
-## hello there 👋
 
-my name is jerry, and i am a student currently studying software development! <img width="120" height="110" alt="bcwavehellohihey" src="https://github.com/user-attachments/assets/a47c1c66-518f-4577-b153-8ed5df824ba1" align="left" />
+<!-- Personal banner -->
 
+<p align="center">
+    <img src="assets/banner.png" width="100%" alt="Welcome to my little corner">
+</p>
 
-im currently working on my own website, some other websites and little starter projects to kickstart my journey into coding........... :_
+<h1 align="center">hello, stranger! ♡</h1>
 
-learning:
+<p align="center">
+    <i>a curious mind wandering through the digital universe.</i>
+</p>
 
-frontend: HTML, CSS, Bootstrap
+<p align="center">
+    student · developer · creative human
+</p>
 
-backend: Javascript, Python, C
+---
 
-more to be added soon!
+### ✦ a little about me
 
-im interested in frontend development and i like to design stuff (when i have inspirations for a certain topic of course)
+hello! i'm jer, a university student from vietnam
+who happens to enjoy a little bit of everything.
 
-i like to listen to alot (and i mean ALOT) of music, i play too much games and i love to design stuff when im inspired
+i spend my time exploring programming, designing
+digital experiences, learning about human psychology,
+and occasionally starting projects that are probably
+a little too ambitious for my own good.
 
-i'm looking for people to learn about frontend designing and efficient ways to study coding (because the current way im doing it right now is bottlenecking me)
+this is where i keep my experiments, ideas,
+unfinished thoughts, and things i've made along the way.
 
-and well people that have the same interests as me
+### ✦ things i'm exploring
 
-how can you reach me?? i have a discord: bagelised
+- programming and software development
+- creative web design
+- human psychology
+- digital communities
+- interactive experiences
+- whatever catches my curiosity next
 
-pronouns: he/him
+### ✦ my little toolbox
 
-<!--
-**jerriest123/jerriest123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p>
+    <img src="https://img.shields.io/badge/C-29344A?style=flat-square&logo=c&logoColor=white">
+    <img src="https://img.shields.io/badge/C++-29344A?style=flat-square&logo=cplusplus&logoColor=white">
+    <img src="https://img.shields.io/badge/Java-29344A?style=flat-square">
+    <img src="https://img.shields.io/badge/HTML-29344A?style=flat-square&logo=html5&logoColor=white">
+    <img src="https://img.shields.io/badge/CSS-29344A?style=flat-square&logo=css&logoColor=white">
+    <img src="https://img.shields.io/badge/JavaScript-29344A?style=flat-square&logo=javascript&logoColor=white">
+    <img src="https://img.shields.io/badge/Git-29344A?style=flat-square&logo=git&logoColor=white">
+</p>
 
-Here are some ideas to get you started:
+still learning, still experimenting,
+and definitely still breaking things.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### ✦ things i've made
+
+| project | a little description |
+| :--- | :--- |
+| [golden crack](PROJECT_LINK) | an interactive educational website i helped develop. |
+| [nyxwing starline](PROJECT_LINK) | a little community travelling through the stars. |
+| [personal website](PROJECT_LINK) | my own little corner of the internet. |
+
+### ✦ currently...
+
+- learning new things
+- experimenting with interactive web design
+- working on personal projects
+- trying not to create another unfinished project
+
+### ✦ elsewhere on the internet
+
+[website](YOUR_WEBSITE) ·
+[discord](YOUR_DISCORD_LINK) ·
+[email](mailto:YOUR_EMAIL)
+
+---
+
+<p align="center">
+    <i>the universe is vast, and there's still so much to learn.</i>
+</p>
+
+<p align="center">
+    thanks for stopping by. ♡
+</p>
