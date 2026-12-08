@@ -43,7 +43,7 @@
 </p>
 
 <p align="center">
-    <sub>there is a very high chance that i have headphones on.</sub>
+    <sub>there is a very high chance that i have iems on.</sub>
 </p>
 
 <p align="center">
@@ -130,7 +130,7 @@ i enjoy understanding the little details behind things.
 
 the way people think, the way music makes us feel,
 the way communities form, and the way something as
-simple as a website can have its own personality.
+simple as a website can have its own personality. occasionally some horror stuff as well..
 
 i'm particularly interested in the intersection
 between technology and humanity.
