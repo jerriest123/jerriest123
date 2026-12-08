@@ -311,12 +311,12 @@ things i enjoy experimenting with:
 ### 10. numbers and other suspicious statistics
 
 <p align="center">
-    <img src="YOUR_GITHUB_STATS_URL" width="48%">
-    <img src="YOUR_LANGUAGE_STATS_URL" width="48%">
+    <img src="https://github-readme-stats.vercel.app/api?username=jerriest123" width="48%">
+    <img src="https://github-stats-extended.vercel.app/api?username=anuraghazra" width="48%">
 </p>
 
 <p align="center">
-    <img src="YOUR_CONTRIBUTION_GRAPH_URL" width="95%">
+    <img src="[YOUR_CONTRIBUTION_GRAPH_URL](https://github.com/stats-organization/github-stats-extended)" width="95%">
 </p>
 
 <sub>numbers do not accurately represent the amount of
