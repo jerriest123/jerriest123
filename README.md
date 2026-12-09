@@ -184,8 +184,12 @@ sometimes i just like the funny noises.
 </p>
 
 <p align="center"> songs that i currently put on repeat:
-    <img src="assets/music/sensitive.jpg" width="18%" alt="Sensitive">
-    <img src="assets/music/beauty sleep.jpg" width="18%" alt="Beauty Sleep">
+    <a href="https://open.spotify.com/album/1vdXb8ZQNoQu4QQEfSFqMc?si=LK3VmGxNSeu3FAoLnkw1IA">
+    <img src="album covers/sensitive.jpg" width="18%" alt="Sensitive">
+    </a>
+    <a href="https://open.spotify.com/album/3xI4q1yRS4Vr1wMkQxlQjj?si=7kHt7oYzQKaI8_ptDFyatA">
+    <img src="album covers/beauty sleep.jpg" width="18%" alt="Beauty Sleep">
+    </a>
 </p>
 
 **a few artists my ears particularly enjoy:**
