@@ -166,16 +166,22 @@ sometimes i just like the funny noises.
 
 <p align="center"> albums that my ears love currently: </p>
 <p align="center">
-    <img src="album covers/halo.jpg" width="18%" alt="HALO">
-    <img src="album covers/star.jpg" width="18%" alt="STAR">
-    <img src="album covers/nitrous.jpg" width="18%" alt="NITROUS">
-    <img src="album covers/octane.jpg" width="18%" alt="OCTANE">
-    <img src="album covers/prefer not to say.jpg" width="18%" alt="Prefer not to say">
+    <a href="https://open.spotify.com/album/4T7qu6MdxoGjzZPErRWgsO?si=c58324a9f2e24fb0" target="_blank">
+    <img src="album covers/halo.jpg" width="18%" alt="HALO by Tiffany Day">
+        <a href="https://open.spotify.com/album/1HjSoAhxhq4RtappX15Xt7?si=951f1451278a49a9" target="_blank">
+    <img src="album covers/star.jpg" width="18%" alt="STAR by 2hollis">
+            <a href="https://open.spotify.com/album/4T7qu6MdxoGjzZPErRWgsO?si=c58324a9f2e24fb0" target="_blank">
+    <img src="album covers/nitrous.jpg" width="18%" alt="NITROUS by Don Tolver">
+                <a href="https://open.spotify.com/album/4T7qu6MdxoGjzZPErRWgsO?si=c58324a9f2e24fb0" target="_blank">
+    <img src="album covers/octane.jpg" width="18%" alt="OCTANE by Don Tolver">
+                    <a href="https://open.spotify.com/album/4T7qu6MdxoGjzZPErRWgsO?si=c58324a9f2e24fb0" target="_blank">
+    <img src="album covers/prefer not to say.jpg" width="18%" alt="Prefer not to say by Tanger" >
+                        <a href="https://open.spotify.com/album/4T7qu6MdxoGjzZPErRWgsO?si=c58324a9f2e24fb0" target="_blank">
 </p>
 
-<p align="center">
+<p align="center"> songs that i currently put on repeat:
     <img src="assets/music/sensitive.jpg" width="18%" alt="Sensitive">
-    <img src="assets/music/beauty-sleep.jpg" width="18%" alt="Beauty Sleep">
+    <img src="assets/music/beauty sleep.jpg" width="18%" alt="Beauty Sleep">
 </p>
 
 **a few artists my ears particularly enjoy:**
