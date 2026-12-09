@@ -172,11 +172,11 @@ sometimes i just like the funny noises.
     <img src="album covers/star.jpg" width="18%" alt="STAR by 2hollis">
             <a href="https://open.spotify.com/album/4T7qu6MdxoGjzZPErRWgsO?si=c58324a9f2e24fb0" target="_blank">
     <img src="album covers/nitrous.jpg" width="18%" alt="NITROUS by Don Tolver">
-                <a href="https://open.spotify.com/album/4T7qu6MdxoGjzZPErRWgsO?si=c58324a9f2e24fb0" target="_blank">
+                <a href="https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n?si=7a3404922a344fa8" target="_blank">
     <img src="album covers/octane.jpg" width="18%" alt="OCTANE by Don Tolver">
-                    <a href="https://open.spotify.com/album/4T7qu6MdxoGjzZPErRWgsO?si=c58324a9f2e24fb0" target="_blank">
+                    <a href="https://open.spotify.com/album/131x9G87mD0hP0hGZc9qYN?si=HudWUC9XSIWUYB2zU24WJQ" target="_blank">
     <img src="album covers/prefer not to say.jpg" width="18%" alt="Prefer not to say by Tanger" >
-                        <a href="https://open.spotify.com/album/4T7qu6MdxoGjzZPErRWgsO?si=c58324a9f2e24fb0" target="_blank">
+                        <a href="https://open.spotify.com/album/7I6FG7K65iu8jP1vSMgAha?si=701114614a0b42d1" target="_blank">
 </p>
 
 <p align="center"> songs that i currently put on repeat:
