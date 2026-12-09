@@ -166,17 +166,21 @@ sometimes i just like the funny noises.
 
 <p align="center"> albums that my ears love currently: </p>
 <p align="center">
-    <a href="https://open.spotify.com/album/4T7qu6MdxoGjzZPErRWgsO?si=c58324a9f2e24fb0" target="_blank">
-    <img src="album covers/halo.jpg" width="18%" alt="HALO by Tiffany Day">
-        <a href="https://open.spotify.com/album/1HjSoAhxhq4RtappX15Xt7?si=951f1451278a49a9" target="_blank">
-    <img src="album covers/star.jpg" width="18%" alt="STAR by 2hollis">
-            <a href="https://open.spotify.com/album/4T7qu6MdxoGjzZPErRWgsO?si=c58324a9f2e24fb0" target="_blank">
-    <img src="album covers/nitrous.jpg" width="18%" alt="NITROUS by Don Tolver">
-                <a href="https://open.spotify.com/album/131x9G87mD0hP0hGZc9qYN?si=HudWUC9XSIWUYB2zU24WJQ" target="_blank">
-    <img src="album covers/octane.jpg" width="18%" alt="OCTANE by Don Tolver">
-                    <a href="https://open.spotify.com/album/7I6FG7K65iu8jP1vSMgAha?si=701114614a0b42d1" target="_blank">
-    <img src="album covers/prefer not to say.jpg" width="18%" alt="Prefer not to say by Tanger" >
-                        <a href="https://open.spotify.com/album/7I6FG7K65iu8jP1vSMgAha?si=b8122c7200a340e2" target="_blank">
+    <a href="https://open.spotify.com/album/4T7qu6MdxoGjzZPErRWgsO">
+        <img src="album%20covers/halo.jpg" width="18%" alt="HALO by Tiffany Day">
+    </a>
+    <a href="https://open.spotify.com/album/1HjSoAhxhq4RtappX15Xt7">
+        <img src="album%20covers/star.jpg" width="18%" alt="STAR by 2hollis">
+    </a>
+    <a href="https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n?si=13fy3XFeS9SidCl-R2Nxng">
+        <img src="album%20covers/nitrous.jpg" width="18%" alt="NITROUS by Don Toliver">
+    </a>
+    <a href="https://open.spotify.com/album/131x9G87mD0hP0hGZc9qYN">
+        <img src="album%20covers/octane.jpg" width="18%" alt="OCTANE by Don Toliver">
+    </a>
+    <a href="https://open.spotify.com/album/7I6FG7K65iu8jP1vSMgAha">
+        <img src="album%20covers/prefer%20not%20to%20say.jpg" width="18%" alt="Prefer not to say by Tanger">
+    </a>
 </p>
 
 <p align="center"> songs that i currently put on repeat:
